@@ -1,16 +1,24 @@
-## Hi there 👋
+# Greetings, I'm TravisY78931 🏔️
 
-<!--
-**TravisY78931/TravisY78931** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Android developer.
 
-Here are some ideas to get you started:
+**Tech I use:** Python & Flask, SQL & PostgreSQL, Lua, Zig, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🌱 Learning Portuguese and English
+- 📍 Based in Heidelberg, Germany
+
+### Right now
+
+- 🔨 Building a browser extension
+- 🧪 Exploring open source
+
+### Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Away from the keyboard
+
+- Loves basketball and fantasy books
+- Trying to keep the plants alive
